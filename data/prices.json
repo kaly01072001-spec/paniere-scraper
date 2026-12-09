@@ -1,6 +1,11 @@
 {
-  "generated_at": "2026-12-08T13:16:41.635255+00:00",
+  "generated_at": "2026-12-09T14:35:36.643463+00:00",
   "prices": [
+    {
+      "magasin_id": "leclerc-loos",
+      "produit_id": "oignons",
+      "prix": 1.99
+    },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "lait-demi",
@@ -14,7 +19,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "yaourt-nat",
-      "prix": 11.99
+      "prix": 34.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -24,17 +29,17 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "beurre-doux",
-      "prix": 18.99
+      "prix": 20.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "beurre-sel",
-      "prix": 58.99
+      "prix": 5.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "oeufs",
-      "prix": 44.99
+      "prix": 18.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -54,7 +59,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "pates-penne",
-      "prix": 19.99
+      "prix": 7.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -99,12 +104,12 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "thon",
-      "prix": 3.99
+      "prix": 8.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "sucre",
-      "prix": 14.99
+      "prix": 34.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -124,7 +129,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "chocolat-pdr",
-      "prix": 59.99
+      "prix": 11.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -149,7 +154,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "baguette",
-      "prix": 14.99
+      "prix": 46.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -179,17 +184,17 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "bananes",
-      "prix": 11.99
+      "prix": 34.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "pdt",
-      "prix": 24.99
+      "prix": 2.49
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "oignons",
-      "prix": 24.99
+      "prix": 34.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -199,7 +204,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "salade",
-      "prix": 8.99
+      "prix": 5.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -249,7 +254,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "saumon",
-      "prix": 59.99
+      "prix": 11.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -309,7 +314,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "vaisselle",
-      "prix": 19.99
+      "prix": 20.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -324,7 +329,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "gel-douche",
-      "prix": 18.99
+      "prix": 7.99
     }
   ]
 }
