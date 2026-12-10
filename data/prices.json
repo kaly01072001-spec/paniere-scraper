@@ -1,15 +1,10 @@
 {
-  "generated_at": "2026-12-09T14:35:36.643463+00:00",
+  "generated_at": "2026-12-10T16:48:42.213245+00:00",
   "prices": [
-    {
-      "magasin_id": "leclerc-loos",
-      "produit_id": "oignons",
-      "prix": 1.99
-    },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "lait-demi",
-      "prix": 7.55
+      "prix": 3.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -29,7 +24,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "beurre-doux",
-      "prix": 20.99
+      "prix": 18.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -49,7 +44,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "creme",
-      "prix": 32.99
+      "prix": 39.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -69,7 +64,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "riz",
-      "prix": 14.99
+      "prix": 9.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -79,12 +74,12 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "huile-olive",
-      "prix": 59.99
+      "prix": 58.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "sel",
-      "prix": 7.99
+      "prix": 34.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -124,7 +119,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "the",
-      "prix": 53.99
+      "prix": 49.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -139,7 +134,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "cereales",
-      "prix": 7.99
+      "prix": 58.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -149,7 +144,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "pain-mie",
-      "prix": 1.99
+      "prix": 1.65
     },
     {
       "magasin_id": "lidl-loos",
@@ -169,7 +164,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "brioche",
-      "prix": 4.99
+      "prix": 0.88
     },
     {
       "magasin_id": "lidl-loos",
@@ -204,7 +199,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "salade",
-      "prix": 5.99
+      "prix": 8.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -234,7 +229,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "jambon",
-      "prix": 39.99
+      "prix": 11.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -274,7 +269,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "legumes-surg",
-      "prix": 7.99
+      "prix": 5.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -309,7 +304,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "papier-wc",
-      "prix": 24.99
+      "prix": 39.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -324,7 +319,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "dentifrice",
-      "prix": 16.99
+      "prix": 17.99
     },
     {
       "magasin_id": "lidl-loos",
