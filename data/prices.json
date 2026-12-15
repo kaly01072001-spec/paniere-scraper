@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T17:15:04.135432+00:00",
+  "generated_at": "2026-12-15T21:38:32.487567+00:00",
   "prices": [
     {
       "magasin_id": "lidl-loos",
@@ -9,7 +9,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "lait-entier",
-      "prix": 11.99
+      "prix": 14.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -34,17 +34,17 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "oeufs",
-      "prix": 18.99
+      "prix": 9.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "fromage-rape",
-      "prix": 29.99
+      "prix": 7.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "creme",
-      "prix": 39.99
+      "prix": 11.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -79,17 +79,17 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "sel",
-      "prix": 17.89
-    },
-    {
-      "magasin_id": "lidl-loos",
-      "produit_id": "farine",
       "prix": 11.99
     },
     {
       "magasin_id": "lidl-loos",
+      "produit_id": "farine",
+      "prix": 34.99
+    },
+    {
+      "magasin_id": "lidl-loos",
       "produit_id": "sauce-tomate",
-      "prix": 19.99
+      "prix": 7.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -99,7 +99,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "thon",
-      "prix": 7.99
+      "prix": 3.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -129,7 +129,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "biscuits",
-      "prix": 26.99
+      "prix": 24.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -139,12 +139,12 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "miel",
-      "prix": 5.99
+      "prix": 18.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "pain-mie",
-      "prix": 1.65
+      "prix": 0.88
     },
     {
       "magasin_id": "lidl-loos",
@@ -159,7 +159,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "croissants",
-      "prix": 26.99
+      "prix": 22.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -179,7 +179,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "bananes",
-      "prix": 54.99
+      "prix": 34.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -189,7 +189,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "oignons",
-      "prix": 54.99
+      "prix": 34.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -199,12 +199,12 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "salade",
-      "prix": 5.99
+      "prix": 26.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "citrons",
-      "prix": 19.99
+      "prix": 7.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -259,17 +259,17 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "crevettes",
-      "prix": 7.99
+      "prix": 9.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "frites",
-      "prix": 7.99
+      "prix": 44.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "legumes-surg",
-      "prix": 4.19
+      "prix": 7.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -279,27 +279,27 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "glace",
-      "prix": 11.99
+      "prix": 79.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "eau",
-      "prix": 54.99
+      "prix": 4.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "jus-orange",
-      "prix": 11.99
+      "prix": 4.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "soda",
-      "prix": 11.99
+      "prix": 34.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "cafe-grains",
-      "prix": 59.99
+      "prix": 54.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -309,22 +309,22 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "vaisselle",
-      "prix": 9.99
+      "prix": 19.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "lessive",
-      "prix": 39.99
+      "prix": 11.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "dentifrice",
-      "prix": 17.99
+      "prix": 12.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "gel-douche",
-      "prix": 18.99
+      "prix": 58.99
     }
   ]
 }
