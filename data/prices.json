@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T08:34:43.133453+00:00",
+  "generated_at": "2026-12-18T08:10:21.692392+00:00",
   "prices": [
     {
       "magasin_id": "lidl-loos",
@@ -34,7 +34,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "oeufs",
-      "prix": 18.99
+      "prix": 11.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -54,7 +54,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "pates-penne",
-      "prix": 9.99
+      "prix": 34.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -79,7 +79,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "sel",
-      "prix": 24.99
+      "prix": 34.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -99,7 +99,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "thon",
-      "prix": 3.99
+      "prix": 3.49
     },
     {
       "magasin_id": "lidl-loos",
@@ -134,7 +134,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "cereales",
-      "prix": 9.99
+      "prix": 80.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -149,12 +149,12 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "baguette",
-      "prix": 4.19
+      "prix": 46.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "pain-complet",
-      "prix": 14.99
+      "prix": 9.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -164,7 +164,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "brioche",
-      "prix": 0.88
+      "prix": 1.16
     },
     {
       "magasin_id": "lidl-loos",
@@ -174,7 +174,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "pommes",
-      "prix": 24.99
+      "prix": 34.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -184,7 +184,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "pdt",
-      "prix": 24.99
+      "prix": 11.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -194,7 +194,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "carottes",
-      "prix": 9.99
+      "prix": 34.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -209,12 +209,12 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "courgettes",
-      "prix": 9.99
+      "prix": 34.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "poivrons",
-      "prix": 9.99
+      "prix": 1.79
     },
     {
       "magasin_id": "lidl-loos",
@@ -264,7 +264,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "frites",
-      "prix": 9.99
+      "prix": 44.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -279,17 +279,17 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "glace",
-      "prix": 59.99
+      "prix": 11.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "eau",
-      "prix": 80.99
+      "prix": 34.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "jus-orange",
-      "prix": 4.99
+      "prix": 11.99
     },
     {
       "magasin_id": "lidl-loos",
