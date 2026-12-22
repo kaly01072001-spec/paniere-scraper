@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:43:41.141191+00:00",
+  "generated_at": "2026-12-22T08:49:58.746165+00:00",
   "prices": [
     {
       "magasin_id": "lidl-loos",
@@ -59,7 +59,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "pates-spag",
-      "prix": 9.99
+      "prix": 29.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -104,12 +104,12 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "sucre",
-      "prix": 19.99
+      "prix": 44.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "confiture",
-      "prix": 9.99
+      "prix": 14.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -154,7 +154,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "pain-complet",
-      "prix": 14.99
+      "prix": 8.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -174,32 +174,32 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "pommes",
-      "prix": 75.99
+      "prix": 44.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "bananes",
-      "prix": 29.99
+      "prix": 44.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "pdt",
-      "prix": 11.99
+      "prix": 24.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "oignons",
-      "prix": 80.99
+      "prix": 44.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "carottes",
-      "prix": 41.99
+      "prix": 9.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "salade",
-      "prix": 37.99
+      "prix": 26.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -229,7 +229,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "jambon",
-      "prix": 9.99
+      "prix": 39.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -249,12 +249,12 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "saumon",
-      "prix": 80.99
+      "prix": 39.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "cabillaud",
-      "prix": 21.99
+      "prix": 29.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -279,12 +279,12 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "glace",
-      "prix": 31.99
+      "prix": 24.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "eau",
-      "prix": 4.99
+      "prix": 76.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -294,7 +294,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "soda",
-      "prix": 63.99
+      "prix": 44.99
     },
     {
       "magasin_id": "lidl-loos",
