@@ -1,11 +1,6 @@
 {
-  "generated_at": "2026-12-25T08:59:29.221627+00:00",
+  "generated_at": "2026-12-26T08:37:38.479355+00:00",
   "prices": [
-    {
-      "magasin_id": "leclerc-loos",
-      "produit_id": "papier-wc",
-      "prix": 0.24
-    },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "lait-demi",
@@ -39,7 +34,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "oeufs",
-      "prix": 29.99
+      "prix": 9.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -59,12 +54,12 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "pates-penne",
-      "prix": 14.99
+      "prix": 9.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "pates-spag",
-      "prix": 54.99
+      "prix": 9.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -114,7 +109,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "confiture",
-      "prix": 14.99
+      "prix": 9.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -164,7 +159,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "croissants",
-      "prix": 22.99
+      "prix": 26.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -184,7 +179,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "bananes",
-      "prix": 54.99
+      "prix": 44.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -199,7 +194,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "carottes",
-      "prix": 7.99
+      "prix": 28.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -214,12 +209,12 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "courgettes",
-      "prix": 9.99
+      "prix": 44.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "poivrons",
-      "prix": 19.99
+      "prix": 14.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -234,12 +229,12 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "jambon",
-      "prix": 9.99
+      "prix": 39.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "saucisses",
-      "prix": 17.99
+      "prix": 11.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -274,7 +269,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "legumes-surg",
-      "prix": 14.99
+      "prix": 7.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -289,7 +284,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "eau",
-      "prix": 79.99
+      "prix": 24.99
     },
     {
       "magasin_id": "lidl-loos",
