@@ -1,20 +1,15 @@
 {
-  "generated_at": "2026-12-30T09:28:34.485185+00:00",
+  "generated_at": "2026-12-31T09:27:20.557609+00:00",
   "prices": [
-    {
-      "magasin_id": "leclerc-loos",
-      "produit_id": "miel",
-      "prix": 11.96
-    },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "lait-demi",
-      "prix": 14.99
+      "prix": 49.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "lait-entier",
-      "prix": 11.99
+      "prix": 14.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -29,7 +24,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "beurre-doux",
-      "prix": 24.99
+      "prix": 19.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -44,7 +39,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "fromage-rape",
-      "prix": 39.99
+      "prix": 29.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -59,12 +54,12 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "pates-penne",
-      "prix": 11.99
+      "prix": 19.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "pates-spag",
-      "prix": 11.99
+      "prix": 9.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -94,17 +89,17 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "sauce-tomate",
-      "prix": 17.99
+      "prix": 19.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "lentilles",
-      "prix": 17.99
+      "prix": 19.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "thon",
-      "prix": 7.99
+      "prix": 3.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -114,7 +109,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "confiture",
-      "prix": 17.99
+      "prix": 9.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -134,7 +129,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "biscuits",
-      "prix": 24.99
+      "prix": 8.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -169,7 +164,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "brioche",
-      "prix": 8.99
+      "prix": 39.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -184,7 +179,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "bananes",
-      "prix": 29.99
+      "prix": 54.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -209,7 +204,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "citrons",
-      "prix": 17.99
+      "prix": 19.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -219,12 +214,12 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "poivrons",
-      "prix": 11.99
+      "prix": 19.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "poulet",
-      "prix": 17.99
+      "prix": 9.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -234,17 +229,17 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "jambon",
-      "prix": 9.99
-    },
-    {
-      "magasin_id": "lidl-loos",
-      "produit_id": "saucisses",
       "prix": 11.99
     },
     {
       "magasin_id": "lidl-loos",
+      "produit_id": "saucisses",
+      "prix": 21.99
+    },
+    {
+      "magasin_id": "lidl-loos",
       "produit_id": "lardons",
-      "prix": 12.99
+      "prix": 9.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -264,7 +259,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "crevettes",
-      "prix": 12.99
+      "prix": 9.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -294,7 +289,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "jus-orange",
-      "prix": 11.99
+      "prix": 3.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -314,7 +309,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "vaisselle",
-      "prix": 17.99
+      "prix": 19.99
     },
     {
       "magasin_id": "lidl-loos",
