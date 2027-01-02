@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:40:36.235462+00:00",
+  "generated_at": "2027-01-02T09:20:31.538859+00:00",
   "prices": [
     {
       "magasin_id": "lidl-loos",
@@ -24,7 +24,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "beurre-doux",
-      "prix": 19.99
+      "prix": 11.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -39,7 +39,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "fromage-rape",
-      "prix": 29.99
+      "prix": 39.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -74,7 +74,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "huile-olive",
-      "prix": 58.99
+      "prix": 9.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -104,7 +104,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "sucre",
-      "prix": 29.99
+      "prix": 19.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -164,7 +164,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "brioche",
-      "prix": 8.99
+      "prix": 39.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -179,7 +179,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "bananes",
-      "prix": 29.99
+      "prix": 19.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -199,7 +199,7 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "salade",
-      "prix": 8.99
+      "prix": 7.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -209,12 +209,12 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "courgettes",
-      "prix": 22.99
+      "prix": 9.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "poivrons",
-      "prix": 14.99
+      "prix": 19.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -234,17 +234,17 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "saucisses",
-      "prix": 17.99
+      "prix": 11.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "lardons",
-      "prix": 58.99
+      "prix": 9.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "dinde",
-      "prix": 17.99
+      "prix": 11.99
     },
     {
       "magasin_id": "lidl-loos",
@@ -279,12 +279,12 @@
     {
       "magasin_id": "lidl-loos",
       "produit_id": "glace",
-      "prix": 23.99
+      "prix": 22.99
     },
     {
       "magasin_id": "lidl-loos",
       "produit_id": "eau",
-      "prix": 79.99
+      "prix": 3.99
     },
     {
       "magasin_id": "lidl-loos",
